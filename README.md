@@ -1,6 +1,6 @@
-#AI Usage
+# AI Usage
 
-##All AI interactions were with claude model sonnet 4.5
+## All AI interactions were with claude model sonnet 4.5
 
 1. I after generating the skeleton of the frontend using built in flutter functionality I used Claude to create a skeleton for the FastAPI backend. This was simple to verify it's correctness as I've worked with FastAPI before, so it handled chore tasks.
 

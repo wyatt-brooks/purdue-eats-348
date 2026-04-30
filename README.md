@@ -12,4 +12,6 @@
 
 5. My experience is mainly in Typescript for frontend, so Claude was a good tool for speeding up my learning in flutter. I presented it with how I would think of or approach something in Typescript and it showed the relavant ideas in flutter/dart. I then manually tested any code snippets from this that I used. Additionally, as I read flutter's very well made documentation I cross referenced concepts that Claude models helped me learn. It was espeically helpful for understanding the dictionary approach for api responses that is standard for fluttter.
 
-6. Finally, I used AI to double check my index selection after adding them to my DB
+6. I used AI to generate a gitignore to ensure project secret safety
+
+7. Finally, I used AI to double check my index selection after adding them to my DB
